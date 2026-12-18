@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background: linear-gradient(165deg, #0f1d32 0%, #13233c 48%, #162844 100%);
+    color: #f1f5f9;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hero-radial-glow {
+  background-image:
+    radial-gradient(ellipse 65% 50% at 22% 18%, rgba(229, 184, 75, 0.11), transparent 70%),
+    radial-gradient(ellipse 55% 45% at 78% 24%, rgba(56, 189, 248, 0.12), transparent 70%);
+}
+
+@keyframes waveBounce {
+  0%, 100% {
+    transform: scaleY(0.28);
+    opacity: 0.55;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.wave-bar {
+  animation: waveBounce 0.9s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@keyframes scanBeam {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(220%);
+  }
+}
+
+.scan-beam {
+  animation: scanBeam 1s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wave-bar,
+  .scan-beam {
+    animation: none;
+  }
+}
+
+/* Print Styles: Clean white background and dark ink for ink-saving printouts */
+@media print {
+  @page {
+    margin: 12mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #0f172a !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-surface {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    border-color: #cbd5e1 !important;
+    box-shadow: none !important;
+  }
+
+  .print-surface * {
+    color: #0f172a !important;
+  }
+
+  .print-surface .print-muted {
+    color: #475569 !important;
+  }
+
+  .print-surface .print-gold-accent {
+    border-color: #b45309 !important;
+    color: #92400e !important;
+  }
+
+  .print-only-container {
+    display: block !important;
+    position: static !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+}

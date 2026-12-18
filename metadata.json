@@ -1,0 +1,6 @@
+{
+  "name": "Pancasila Edumatrix — Grid Empathy Walk",
+  "description": "Media pembelajaran PPKn dan pencegahan dini perundungan untuk siswa SD berlandaskan Sila ke-2 Pancasila (UNESA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
