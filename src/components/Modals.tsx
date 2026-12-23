@@ -212,7 +212,7 @@ export const OrderModal: React.FC<OrderModalProps> = ({ isOpen, onClose }) => {
 
   if (!isOpen) return null;
 
-  const total = qty * 175000;
+  const total = qty * 235000;
   const orderText = `Halo Admin Pancasila Edumatrix UNESA, saya ${
     teacherName.trim() || '(Nama Guru)'
   } dari ${
@@ -257,7 +257,7 @@ export const OrderModal: React.FC<OrderModalProps> = ({ isOpen, onClose }) => {
             <div>
               <h3 className="text-lg font-bold text-slate-100">Pesan Paket Bundling Sekolah</h3>
               <p className="text-xs text-slate-300">
-                WhatsApp Resmi: <span className="font-mono font-semibold text-emerald-300">{WHATSAPP_DISPLAY}</span> · Rp175.000/paket
+                WhatsApp Resmi: <span className="font-mono font-semibold text-emerald-300">{WHATSAPP_DISPLAY}</span> · Rp235.000/paket
               </p>
             </div>
           </div>
@@ -337,7 +337,7 @@ export const OrderModal: React.FC<OrderModalProps> = ({ isOpen, onClose }) => {
             </div>
             <div className="flex items-center justify-between p-3.5 rounded-xl bg-[#101F36] border border-sky-300/15">
               <div>
-                <p className="text-xs text-slate-300">Jumlah Paket (Rp175.000/paket)</p>
+                <p className="text-xs text-slate-300">Jumlah Paket (Rp235.000/paket)</p>
                 <p className="text-base font-bold text-amber-300 font-mono tabular-nums mt-0.5">
                   Rp{total.toLocaleString('id-ID')}
                 </p>
