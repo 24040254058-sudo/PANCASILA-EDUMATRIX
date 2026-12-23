@@ -195,7 +195,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               <p className="text-xs text-slate-300">Investasi Media Pembelajaran</p>
               <div className="flex items-baseline gap-2 mt-1">
                 <span className="font-display text-4xl font-extrabold text-amber-300 tabular-nums">
-                  Rp175.000
+                  Rp235.000
                 </span>
                 <span className="text-sm text-slate-300">/ paket</span>
               </div>
